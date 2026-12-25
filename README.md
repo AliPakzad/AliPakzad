@@ -4,7 +4,7 @@
 I specialize in building end-to-end Deep Learning and Machine Learning pipelines, from robust data preprocessing to model deployment. 
 
 🎓 MSc in Advanced Computer Science from the University of Leeds (UK)
-🏅 6x Kaggle Bronze Medalist
+🏅 11x Kaggle Bronze Medalist
 🌍 Open to relocation and international opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ali-pakzad-b145a3b4)
